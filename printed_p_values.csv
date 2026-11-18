@@ -1,0 +1,26 @@
+figure,comparison,printed_p,test_stated,source
+Fig 5B,Behavior only vs Behavior + coupling,0.812,Mann-Whitney U-test,Figure 5 caption and label printed in the figure
+Fig 5C,Behavior only vs Behavior + coupling,0.469,Mann-Whitney U-test,Figure 5 caption and label printed in the figure
+Fig 5D,Behavior only vs Behavior + coupling,0.039,Mann-Whitney U-test,Figure 5 caption and label printed in the figure
+Fig 5E,Behavior only vs Behavior + coupling,0.547,Mann-Whitney U-test,Figure 5 caption and label printed in the figure
+Fig S9A AC,State 1 vs All State,0.469,Mann-Whitney U-test (Figure S9 caption),label printed in the figure
+Fig S9B AC,State 1 vs All State,0.812,Mann-Whitney U-test (Figure S9 caption),label printed in the figure
+Fig S9C AC,State 1 vs All State,0.469,Mann-Whitney U-test (Figure S9 caption),label printed in the figure
+Fig S9A PPC,State 1 vs All State,0.016,Mann-Whitney U-test (Figure S9 caption),label printed in the figure
+Fig S9B PPC,State 1 vs All State,0.195,Mann-Whitney U-test (Figure S9 caption),label printed in the figure
+Fig S9C PPC,State 1 vs All State,0.008,Mann-Whitney U-test (Figure S9 caption),label printed in the figure
+Fig S11A AC,State 1 vs All State,0.109,Mann-Whitney U-test (Figure S11 caption),label printed in the figure
+Fig S11B AC,State 1 vs All State,0.219,Mann-Whitney U-test (Figure S11 caption),label printed in the figure
+Fig S11C AC,State 1 vs All State,0.156,Mann-Whitney U-test (Figure S11 caption),label printed in the figure
+Fig S11D AC,State 1 vs All State,0.938,Mann-Whitney U-test (Figure S11 caption),label printed in the figure
+Fig S11A PPC,State 1 vs All State,0.008,Mann-Whitney U-test (Figure S11 caption),label printed in the figure
+Fig S11B PPC,State 1 vs All State,1.0,Mann-Whitney U-test (Figure S11 caption),label printed in the figure
+Fig S11C PPC,State 1 vs All State,0.547,Mann-Whitney U-test (Figure S11 caption),label printed in the figure
+Fig S11D PPC,State 1 vs All State,0.008,Mann-Whitney U-test (Figure S11 caption),label printed in the figure
+Fig S2C,No Opto vs Opto,0.48,Wilcoxon signed rank test,Figure S2 caption (C)
+Fig S3A,Trial t vs 0,0.561,Wilcoxon signed rank test,Figure S3 caption
+Fig S3A,Trial t+1 vs 0,0.367,Wilcoxon signed rank test,Figure S3 caption
+Fig S3B,Trial t vs 0,0.006,Wilcoxon signed rank test,Figure S3 caption
+Fig S3B,Trial t+1 vs 0,0.4,Wilcoxon signed rank test,Figure S3 caption
+Fig S3C,Trial t vs 0,0.8,Wilcoxon signed rank test,Figure S3 caption
+Fig S3C,Trial t+1 vs 0,0.021,Wilcoxon signed rank test,Figure S3 caption
