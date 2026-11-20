@@ -1,3 +1,5 @@
 numpy
 scipy
 # pymupdf is needed only to re-extract the dots from the PDF (extract_pdf_dots.py)
+pymupdf
+matplotlib

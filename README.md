@@ -118,6 +118,40 @@ First dot of the first two columns of 15 of the 25 panels, in y-axis units; the 
 <tr><td>Fig S11A PPC (State 1 / All State)</td><td>default_rng 42</td><td>56-63 / 88-95</td><td>10.94</td><td>10.94</td><td>21.6</td><td>21.6</td></tr>
 </table>
 
+## Figure overlays
+
+Red ring: a published dot that the generator reproduces. Black `+`: the generated value, at the dot's own sideways position. Grey ring: a dot read from the figure that is not reproduced (`python make_overlays.py`).
+
+![Figure 2: 33 of 63 points reproduced](overlays/figure_2_overlay.png)
+Figure 2 of Bandi et al. 2025 (CC BY-NC-ND 4.0), with markers added.
+
+![Figure 3: 8 of 15 points reproduced](overlays/figure_3_overlay.png)
+Figure 3 of Bandi et al. 2025 (CC BY-NC-ND 4.0), with markers added.
+
+![Figure 5: 60 of 60 points reproduced](overlays/figure_5_overlay.png)
+Figure 5 of Bandi et al. 2025 (CC BY-NC-ND 4.0), with markers added.
+
+![Figure S2: 30 of 30 points reproduced](overlays/figure_S2_overlay.png)
+Figure S2 of Bandi et al. 2025 (CC BY-NC-ND 4.0), with markers added.
+
+![Figure S3: 72 of 72 points reproduced](overlays/figure_S3_overlay.png)
+Figure S3 of Bandi et al. 2025 (CC BY-NC-ND 4.0), with markers added.
+
+![Figure S9: 90 of 90 points reproduced](overlays/figure_S9_overlay.png)
+Figure S9 of Bandi et al. 2025 (CC BY-NC-ND 4.0), with markers added.
+
+![Figure S11: 120 of 120 points reproduced](overlays/figure_S11_overlay.png)
+Figure S11 of Bandi et al. 2025 (CC BY-NC-ND 4.0), with markers added.
+
+![Figure S3, panel A, trial t, close-up](overlays/figure_S3_zoom_s3a_trial_t.png)
+Close-up of Figure S3 of Bandi et al. 2025 (CC BY-NC-ND 4.0), with markers added.
+
+![Figure S9, panel C, PPC, state 1, close-up](overlays/figure_S9_zoom_s9c_ppc_state_1.png)
+Close-up of Figure S9 of Bandi et al. 2025 (CC BY-NC-ND 4.0), with markers added.
+
+![Figure S11, panel D, AC, state 1, close-up](overlays/figure_S11_zoom_s11d_ac_state_1.png)
+Close-up of Figure S11 of Bandi et al. 2025 (CC BY-NC-ND 4.0), with markers added.
+
 ## Supporting observations
 
 From `python checks.py`:
@@ -206,6 +240,7 @@ cover the rest of the reproduction.
 |---|---|
 | `generate.py`, `replay.py`, `checks.py` | the program, the comparison (writes `compare.csv`), the observations |
 | `extract_pdf_dots.py` | reads the dots from the PDF |
+| `make_overlays.py`, `overlays/` | the figure overlays above (PyMuPDF, matplotlib; reads `compare.csv`, `PMC11142168-figure-dots.csv` and `sources/10.1101--2024.05.23.595581.pdf`) |
 | `PMC11142168-figure-dots.csv` | 450 dots read from the PDF (413 compared, 37 not matched) |
 | `printed_summaries.csv`, `printed_p_values.csv` | numbers printed in captions, text and figures |
 | `compare.csv` | published, generated, diff for each of the 413 dots |
@@ -220,6 +255,7 @@ python checks.py
 # optional: re-read the dots
 mkdir -p sources && curl -o sources/10.1101--2024.05.23.595581.pdf https://pmc-oa-opendata.s3.amazonaws.com/PMC11142168.2/PMC11142168.2.pdf
 pip install pymupdf && python extract_pdf_dots.py
+python make_overlays.py   # optional: redraws overlays/ (needs the same PDF)
 cd rngdetect_replay_kit && python replay.py
 ```
 
